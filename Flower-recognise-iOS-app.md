@@ -21,4 +21,4 @@ https://www.anexinet.com/blog/install-app-ios-simulator/
 Using coreML and caffe
 
 
-Note - There is a limitation size to upload in github. Please contact me if you want to try out the app
+Note - There is a limitation size to upload in githu - seem I have exceed that. Please contact me if you want to try out the app
